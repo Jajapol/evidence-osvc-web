@@ -8,8 +8,8 @@ Web nemá serverovou část, formulář, analytiku, reklamní skripty ani vlastn
 
 Publikační větev: `main`, složka `/ (root)`. Doporučený název repozitáře: `evidence-osvc-web`.
 
-Předpokládaná adresa po skutečném založení a aktivaci Pages: `https://jajapol.github.io/evidence-osvc-web/`.
+Veřejná adresa aktivního webu: `https://jajapol.github.io/evidence-osvc-web/`.
 
-Soubor `.nojekyll` vypíná zpracování Jekyllem. Soubor Google Search Console nebo ověřovací metaznačka se doplní až z konkrétního ověřovacího dialogu pro skutečně publikovanou adresu.
+Soubor `.nojekyll` vypíná zpracování Jekyllem. Ověřovací metaznačka z Google Search Console je uložena v hlavičce domovské stránky. Vlastnictví URL bylo ověřeno 29. 11. 2026; metaznačku neodstraňujte.
 
 Změna webových dokumentů nebo OAuth nemění distribuovanou aplikaci, ceny ani licence v obchodech.
